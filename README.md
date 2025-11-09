@@ -5,8 +5,8 @@ Este projeto academico, criado por Arthur Soares, Becca Beccari e João Bender r
 ## Como Usar
 
 **Windows:**
-1. Duplo clique em `INSTALAR.bat` (apenas na primeira vez)
-2. Duplo clique em `executar_analise.bat` para rodar a análise
+1. Abra `INSTALAR.bat` (apenas na primeira vez)
+2. Abra `executar_analise.bat` para rodar a análise
 
 **Linux/Mac:**
 ```bash
@@ -19,7 +19,7 @@ pip install -r requirements.txt
 python stroke_analysis.py
 ```
 
-## 📊 Conteúdo da Análise
+## Conteúdo da Análise
 
 O script `stroke_analysis.py` contém:
 
@@ -45,7 +45,7 @@ O script `stroke_analysis.py` contém:
    - Importância das features
 7. **Resumo e Principais Fatores de Risco**: Análise consolidada dos resultados
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 Stroke-Analysis/
